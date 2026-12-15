@@ -1,53 +1,61 @@
-# Hi there 👋, I'm Awais Raza
+<div align="center">
 
-## 🚀 AI Engineering Student | Python • C++ • Machine Learning • DSA
+```text
+ ███   █   █   ███   █████   ████
+█   █  █   █  █   █    █    █    
+█████  █ █ █  █████    █     ███ 
+█   █  ██ ██  █   █    █        █
+█   █  █   █  █   █  █████  ████ 
+```
 
-I'm a **BS Artificial Intelligence student at UET Lahore** passionate about **Machine Learning, Data Analysis, and Software Engineering**. I learn by building: I turn ideas into working applications and share the progress publicly.
+**AI Engineering Student | Python • C++ • Machine Learning • DSA**
 
-I work with **NumPy, Pandas, Matplotlib, and Scikit-learn** to clean data, explore it, visualize it, and train machine learning models. Alongside that, I'm building a strong foundation in **Data Structures & Algorithms (C++)** and **Python**, and I enjoy integrating AI APIs into real applications.
+[![Portfolio](https://img.shields.io/badge/Portfolio-codewithawais05-ff3b3b?style=for-the-badge&logo=githubpages&logoColor=white)](https://codewithawais05.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Awais%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithawais05)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awaisrazaansari1111@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=CodewithAwais05&color=ff3b3b&style=for-the-badge&label=VIEWS)
 
-🎯 **Goal:** Become an AI Engineer capable of designing, developing, and deploying production-ready intelligent applications.
-
-📫 **Open to AI/ML and Software Engineering internships.**
-
----
-
-# 🌱 Currently Learning & Building
-
-- 🏠 **Machine Failure Prediction System**: an ML regression project (Pandas, NumPy, Scikit-learn) *(in progress)*
-- 🐍 Python for Artificial Intelligence
-- 🤖 Machine Learning workflow: data cleaning → EDA → model training → evaluation
-- 📚 Data Structures & Algorithms (C++)
-- 🌐 REST API Development
+</div>
 
 ---
 
-# 🚀 Featured Projects
+### `● ABOUT` &nbsp;·&nbsp; `whoami`
 
-### 🏠 Machine Failure Prediction System *(in progress)*
-A machine learning model that predicts machine failures from a pump-sensor dataset. Covers data cleaning, exploratory analysis, model training, and evaluation using **Pandas, NumPy, Matplotlib, and Scikit-learn**.
+```text
+name      : Awais Raza
+role      : BS Artificial Intelligence student @ UET Lahore
+location  : Lahore, Pakistan
+focus     : Machine Learning, Data Analysis, Software Engineering
+goal      : Become an AI Engineer who designs, builds and deploys
+            production-ready intelligent applications
+status    : Open to AI/ML and Software Engineering internships
+```
 
-### 🧠 AI Sentiment Analyzer
-A desktop AI app built with **PySide6** and a **Scikit-learn** backend that classifies the sentiment of text.
+I learn by building. I turn ideas into working applications and share the progress publicly. I use **NumPy, Pandas, Matplotlib and Scikit-learn** to clean, explore, visualize and model data, while building a strong foundation in **DSA (C++)** and **Python**, and integrating AI APIs into real apps.
 
-### 📱 Awais AI
-An Android chat app with dual AI model support, integrating the **Claude and Grok APIs**.
+### `● NOW` &nbsp;·&nbsp; `tail -f activity.log`
 
-### 🤖 AI Desktop Assistant
-An intelligent desktop chatbot built with **C++ & Qt** featuring authentication, chat history, file uploads, and AI integration.
+```text
+[ACTIVE]   Machine Failure Prediction System (Pandas, NumPy, Scikit-learn)
+[LEARNING] Python for Artificial Intelligence
+[LEARNING] ML workflow: data cleaning > EDA > training > evaluation
+[LEARNING] Data Structures & Algorithms (C++)
+[LEARNING] REST API development
+```
 
-### 🎙️ Voice-Controlled AI Assistant
-A JavaScript-based AI assistant with voice interaction using the Speech Recognition and Speech Synthesis APIs.
+### `● PROJECTS` &nbsp;·&nbsp; `ls ./shipped`
 
-### 📚 DSA in C++
-A comprehensive collection of Data Structures & Algorithms implementations in C++ from beginner to advanced.
+| Project | What it is |
+|---|---|
+| **Machine Failure Prediction System** *(in progress)* | ML model that predicts pump failures from sensor data: cleaning, EDA, training and evaluation with Pandas, NumPy, Matplotlib, Scikit-learn |
+| **AI Sentiment Analyzer** | Desktop app built with PySide6 and a Scikit-learn backend that classifies the sentiment of text |
+| **Awais AI** | Android chat app with dual AI model support, using the Claude and Grok APIs |
+| **AI Desktop Assistant** | Chatbot built with C++ and Qt: authentication, chat history, file uploads, AI integration |
+| **Voice-Controlled AI Assistant** | JavaScript assistant using the Speech Recognition and Speech Synthesis APIs |
+| **DSA in C++** | Data structures and algorithms implementations from beginner to advanced |
+| **Portfolio Website** | Personal portfolio showcasing projects, skills and learning journey |
 
-### 🌐 Portfolio Website
-A personal portfolio showcasing my projects, skills, and learning journey.
-
----
-
-# 💻 Tech Stack
+### `● STACK` &nbsp;·&nbsp; `ls ./tools`
 
 **Languages**
 
@@ -74,42 +82,39 @@ A personal portfolio showcasing my projects, skills, and learning journey.
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
----
+### `● STATS`
 
-# 📊 GitHub Stats
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=CodewithAwais05&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&bg_color=0d0d0f&title_color=ff3b3b&icon_color=ff3b3b&text_color=e6e6e6&border_color=3a1515">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=CodewithAwais05&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&bg_color=fff4f1&title_color=d62828&icon_color=d62828&text_color=222222&border_color=f0b8b0">
+    <img alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=CodewithAwais05&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=CodewithAwais05&layout=compact&bg_color=0d0d0f&title_color=ff3b3b&text_color=e6e6e6&border_color=3a1515">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=CodewithAwais05&layout=compact&bg_color=fff4f1&title_color=d62828&text_color=222222&border_color=f0b8b0">
+    <img alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=CodewithAwais05&layout=compact">
+  </picture>
+</p>
 
-![](https://github-readme-stats.shion.dev/api?username=CodewithAwais05&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=CodewithAwais05&mode=daily&background=0d0d0f&stroke=3a1515&ring=ff3b3b&fire=ff3b3b&currStreakLabel=ff3b3b&currStreakNum=e6e6e6&sideNums=e6e6e6&sideLabels=e6e6e6&dates=9a9a9a">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=CodewithAwais05&mode=daily&background=fff4f1&stroke=f0b8b0&ring=d62828&fire=d62828&currStreakLabel=d62828&currStreakNum=222222&sideNums=222222&sideLabels=222222&dates=666666">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=CodewithAwais05&mode=daily">
+  </picture>
+</p>
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=CodewithAwais05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=CodewithAwais05&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1&column=7">
+    <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=CodewithAwais05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7">
+  </picture>
+</p>
 
-# 🔥 GitHub Streak
+<div align="center">
 
-![](https://streak-stats.demolab.com/?user=CodewithAwais05&theme=tokyonight&hide_border=true&mode=daily)
+`Learning never stops. Every project is another step toward becoming a better AI Engineer.`
 
----
-
-# 🧠 Most Used Languages
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=CodewithAwais05&theme=tokyonight&hide_border=true&layout=compact)
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=CodewithAwais05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7)
-
----
-
-# 🌐 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://codewithawais05.github.io/Portfolio/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithawais05)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awaisrazaansari1111@gmail.com)
-
----
-
-![](https://komarev.com/ghpvc/?username=CodewithAwais05&style=for-the-badge)
-
-⭐ *"Learning never stops. Every project is another step toward becoming a better AI Engineer."*
+</div>
